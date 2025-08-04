@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js"defer></script>
+  <!-- GoogleFontsの読み込み -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+JP:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>
+      <a href="index.html" class="logo">
+        <img src="img/logo.svg" alt="長野県のロゴ">
+      </a>
+    </h1>
+    <nav>
+      <ul>
+        <li><a href=index.html#about>長野県について</a></li>
+        <li><a href=index.html#place>観光名所</a></li>
+        <li><a href=index.html#access>アクセス</a></li>
+        <li><a href=index.html#contact・survey>お問い合わせ・アンケート</a></li>
+      </ul>
+    </nav>
+    <button id="btn">ダークモードにする</button>
+  </header>
+  <!--ヒーローセクション-->
+  <section class="hero">
+    <h2>過ごしやすい場所。長野</h2>
+    <p>長野県の魅力をたくさん伝えよう</p>
+    <a href="#about">
+      <img src="img/down.png" alt="下へスクロール">
+    </a>
+  </section>
+  <main>
+    <!--共通セクション-->
+    <section class="main-section about" id="about">
+      <div class="container">
+        <div class="heading-group">
+          <h2>
+            About Nagano
+            <span>長野県について</span>
+          </h2>
+        </div>
+        <div class="layout">
+          <div class="image">
+            <img src="img/about-photo.jpg" alt="当店の写真">
+          </div>
+          <div class="text">
+            <img src="img/logo.svg" alt="長野県のロゴ">
+            <h3>魅力の多い長野</h3>
+            <p>長野県は日本有数の山岳地帯で、美しい自然と四季が魅力の内陸県です。</p>
+            <p>歴史ある寺社や城、温泉地、伝統文化が多く、観光・農業・精密工業が発展しています。</p>
+            <p>自然と都市が調和し、移住やスローライフの地としても注目されています。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--共通セクション2-->
+    <section class="main-section" id="place">
+      <div class="container">
+        <div class="heading-group">
+          <h2>Place</h2>
+            <span>観光名所</span>
+        </div>
+      </div>
+      <ul class="place-list">
+        <li>
+          <div class="place-card">
+            <img src="img/place-1.jpg" alt="善光寺（長野市）">
+            <p class="name">善光寺（長野市）</p>
+            <p class="explane">1400年の歴史を誇る名刹で、「一生に一度は善光寺詣り」と言われる人気スポット。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-2.jpg" alt="松本城（松本市）">
+            <p class="name">松本城（松本市）</p>
+            <p class="explane">国宝に指定された現存五重天守の城で、黒塗りの美しい外観が特徴。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-3.jpg" alt="上高地（松本市・上田市）">
+            <p class="name">上高地（松本市・上田市）</p>
+            <p class="explane">北アルプスの大自然が広がる、日本屈指の山岳景勝地。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-4.jpg" alt="諏訪大社（諏訪市）">
+            <p class="name">諏訪大社（諏訪市）</p>
+            <p class="explane">日本最古級の神社の一つで、御柱祭でも有名。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-5.jpg" alt="戸隠神社（長野市）">
+            <p class="name">戸隠神社（長野市）</p>
+            <p class="explane">神話と伝説が息づく霊場で、五社巡りやそばも有名。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-6.jpg" alt="地獄谷野猿公苑（山ノ内町）">
+            <p class="name">地獄谷野猿公苑（山ノ内町）</p>
+            <p class="explane">温泉に入るニホンザルが世界的にも人気のスポット。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-7.jpg" alt="美ヶ原高原（松本市・上田市）">
+            <p class="name">美ヶ原高原（松本市・上田市）</p>
+            <p class="explane">早朝の日の出は最高。さらに夜は星がきれいに見える。</p>
+          </div>
+        </li>
+        <li>
+          <div class="place-card">
+            <img src="img/place-8.jpg" alt="軽井沢（北佐久郡）">
+            <p class="name">軽井沢（北佐久郡）</p>
+            <p class="explane">洗練された避暑地で、ショッピング・グルメ・自然が融合。写真は白糸の滝。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <!--共通セクション3-->
+    <section class="main-section access" id="access">
+      <div class="container">
+        <div class="layout">
+        <div class="text">
+          <div class="heading-group">
+            <h2>Access</h2>
+            <span>アクセス</span>
+          </div>
+          <h3>
+            駅間の移動時間
+            <span>（新幹線の場合）</span>
+          </h3>
+          <dl>
+            <dt>東京駅-長野駅</dt>
+            <dd>約1時間30分</dd>
+            <dt>新大阪駅-名古屋駅-長野駅</dt>
+            <dd>約3時間30分（名古屋駅-長野駅は特急）</dd>
+            <dt>仙台駅-大宮駅-長野駅</dt>
+            <dd>約2時間30分</dd>
+            <dt>新潟駅-高崎駅-長野駅</dt>
+            <dd>約2時間20分</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--共通セクション4-->
+    <section class="main-section contact・survey" id="contact・survey">
+      <div class="container">
+        <div class="heading-group">
+          <h2>contact・survey</h2>
+            <span>お問い合わせ・アンケート</span>
+        </div>
+        <p>ご不明な点などがあれば、お気軽にお問い合わせください。</p>
+        <p>また、アンケートへの回答もお願いします。</p>
+        <div class="layout">
+          <div class="form">
+            <p class="label">お問い合わせ</p>
+            <a href="contact.html" class="button">お問い合わせフォームへ</a>
+          </div>
+          <div class="form">
+            <p class="label">アンケート</p>
+            <a href="survey.html" class="button">アンケートフォームへ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="index.html"class="logo">
+      <img src="img/logo.svg" alt="長野県のロゴ">
+    </a>
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html#about">長野県について</a>
+        </li>
+        <li>
+          <a href="index.html#place">観光名所</a>
+        </li>
+        <li>
+          <a href="index.html#access">アクセス</a>
+        </li>
+        <li>
+          <a href="index.html#contact・survey">お問い合わせ・アンケート</a>
+        </li>
+      </ul>
+    </nav>
+    <p class="copyright">&copy;2025 NAGANO PREFECTURE</p>
+  </footer>
+  <div id="loading">
+    <img class="spinner" src="https://assets.codepen.io/85188/loading.png" alt="">
+  </div>
+</body>
+</html>
